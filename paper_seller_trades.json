@@ -2,7 +2,7 @@
   "strategy": "seller",
   "started": "2026-07-02T21:25:52.382780+00:00",
   "initial_bankroll": 75.0,
-  "bankroll": 17.049999999999837,
+  "bankroll": 19.909999999999837,
   "trades": [
     {
       "logged_at": "2026-07-02T21:28:12.600327+00:00",
@@ -44177,13 +44177,13 @@
       "entry_price": 0.95,
       "fee": 0.01,
       "cost": 2.86,
-      "status": "resting",
+      "status": "expired",
       "expire_hours": 8,
       "filled_at": null,
       "resolved_yes": null,
-      "pnl": null,
-      "settled_at": null,
-      "exit_reason": null,
+      "pnl": 0.0,
+      "settled_at": "2026-12-16T07:58:16.796530+00:00",
+      "exit_reason": "UNFILLED_EXPIRY",
       "hold_to_settlement": true,
       "yes_mid_at_entry": 0.045,
       "edge_at_entry": 0.015
@@ -44366,6 +44366,27 @@
       "entry_price": 0.95,
       "fee": 0.01,
       "cost": 2.86,
+      "status": "expired",
+      "expire_hours": 8,
+      "filled_at": null,
+      "resolved_yes": null,
+      "pnl": 0.0,
+      "settled_at": "2026-12-16T07:58:17.096413+00:00",
+      "exit_reason": "UNFILLED_CLOSE",
+      "hold_to_settlement": true,
+      "yes_mid_at_entry": 0.05,
+      "edge_at_entry": 0.01
+    },
+    {
+      "logged_at": "2026-12-16T07:58:17.272309+00:00",
+      "strategy": "seller",
+      "kalshi_ticker": "KXINTERCUPADVANCE-26DEC16PSGMAM-MAM",
+      "kalshi_title": "Mamelodi Sundowns To Advance",
+      "side": "no",
+      "contracts": 3,
+      "entry_price": 0.95,
+      "fee": 0.01,
+      "cost": 2.86,
       "status": "resting",
       "expire_hours": 8,
       "filled_at": null,
@@ -44374,8 +44395,8 @@
       "settled_at": null,
       "exit_reason": null,
       "hold_to_settlement": true,
-      "yes_mid_at_entry": 0.05,
-      "edge_at_entry": 0.01
+      "yes_mid_at_entry": 0.045,
+      "edge_at_entry": 0.015
     }
   ]
 }
