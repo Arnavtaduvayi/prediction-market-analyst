@@ -2,7 +2,7 @@
   "strategy": "seller",
   "started": "2026-07-02T21:25:52.382780+00:00",
   "initial_bankroll": 75.0,
-  "bankroll": 12.099999999999834,
+  "bankroll": 9.389999999999834,
   "trades": [
     {
       "logged_at": "2026-07-02T21:28:12.600327+00:00",
@@ -44544,6 +44544,27 @@
       "hold_to_settlement": true,
       "yes_mid_at_entry": 0.085,
       "edge_at_entry": 0.015
+    },
+    {
+      "logged_at": "2026-12-17T00:53:34.999082+00:00",
+      "strategy": "seller",
+      "kalshi_ticker": "KXDIMAYORADVANCE-26DEC16BUCSFE-SFE",
+      "kalshi_title": "Independ. Santa Fe To Advance",
+      "side": "no",
+      "contracts": 3,
+      "entry_price": 0.9,
+      "fee": 0.01,
+      "cost": 2.71,
+      "status": "resting",
+      "expire_hours": 8,
+      "filled_at": null,
+      "resolved_yes": null,
+      "pnl": null,
+      "settled_at": null,
+      "exit_reason": null,
+      "hold_to_settlement": true,
+      "yes_mid_at_entry": 0.1,
+      "edge_at_entry": 0.01
     }
   ]
 }
