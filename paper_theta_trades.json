@@ -2,7 +2,7 @@
   "strategy": "theta",
   "started": "2026-07-02T21:25:52.386350+00:00",
   "initial_bankroll": 75.0,
-  "bankroll": 72.7,
+  "bankroll": 70.75,
   "trades": [
     {
       "logged_at": "2026-07-15T00:02:59.743944+00:00",
@@ -772,6 +772,28 @@
       "hold_to_settlement": true,
       "yes_mid_at_entry": 0.965,
       "hours_left_at_entry": 21.3,
+      "edge_at_entry": 0.01
+    },
+    {
+      "logged_at": "2026-12-31T01:00:07.044013+00:00",
+      "strategy": "theta",
+      "kalshi_ticker": "KXGOLDDIRY-26DEC31H1700-T3400",
+      "kalshi_title": "Will the price of Gold be above 3400 on December 31, 2026 at 05:00 PM EST?",
+      "side": "yes",
+      "contracts": 2,
+      "entry_price": 0.97,
+      "fee": 0.01,
+      "cost": 1.95,
+      "status": "resting",
+      "expire_hours": 6,
+      "filled_at": null,
+      "resolved_yes": null,
+      "pnl": null,
+      "settled_at": null,
+      "exit_reason": null,
+      "hold_to_settlement": true,
+      "yes_mid_at_entry": 0.975,
+      "hours_left_at_entry": 21.0,
       "edge_at_entry": 0.01
     }
   ]
